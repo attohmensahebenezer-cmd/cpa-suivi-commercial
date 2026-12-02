@@ -1,0 +1,4 @@
+# Données de prospection : ne jamais publier
+prive/
+data/
+supabase/seed.sql

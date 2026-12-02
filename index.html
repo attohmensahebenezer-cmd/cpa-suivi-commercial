@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CPA – Suivi commercial</title>
   <meta name="robots" content="noindex, nofollow">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/logo-cpa.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
@@ -15,7 +15,7 @@
   <section id="login" class="login hidden">
     <form id="login-form" class="login-card" autocomplete="on">
       <div class="login-brand">
-        <img src="assets/logo-cpa.svg" alt="CPA" class="logo-lg" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'logo-fallback lg',textContent:'CPA'}))">
+        <img src="assets/logo-cpa.png" alt="CPA" class="logo-lg" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'logo-fallback lg',textContent:'CPA'}))">
         <div>
           <h1>Suivi commercial</h1>
           <p>Consultations &amp; Projets d'Afrique</p>
@@ -31,7 +31,12 @@
       <p id="login-error" class="error hidden"></p>
       <button type="submit" class="btn primary full">Se connecter</button>
       <button type="button" id="forgot" class="link">Code oublié ?</button>
-      <div class="partners" id="login-partners"></div>
+      <div class="partners" id="login-partners">
+        <span class="partners-title">Nos partenaires technologiques</span>
+        <img src="assets/partenaires/solidworks.png" alt="SOLIDWORKS">
+        <img src="assets/partenaires/dassault-systemes.png" alt="Dassault Systèmes">
+        <img src="assets/partenaires/abbk-physicsworks.png" alt="ABBK PhysicsWorks">
+      </div>
     </form>
   </section>
 
@@ -39,7 +44,7 @@
   <div id="app" class="hidden">
     <header class="topbar">
       <div class="brand">
-        <img src="assets/logo-cpa.svg" alt="CPA" class="logo" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'logo-fallback',textContent:'CPA'}))">
+        <img src="assets/logo-cpa.png" alt="CPA" class="logo" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'logo-fallback',textContent:'CPA'}))">
         <div class="brand-text">
           <strong>Gestion commerciale</strong>
           <span>CPA · Togo</span>
@@ -60,6 +65,12 @@
     </header>
     <nav class="tabs" id="tabs" aria-label="Sections"></nav>
     <main id="main" class="main"></main>
+    <footer class="footer">
+      <span>CPA – Consultations &amp; Projets d'Afrique · Partenaires</span>
+      <img src="assets/partenaires/solidworks.png" alt="SOLIDWORKS">
+      <img src="assets/partenaires/dassault-systemes.png" alt="Dassault Systèmes">
+      <img src="assets/partenaires/abbk-physicsworks.png" alt="ABBK PhysicsWorks">
+    </footer>
   </div>
 
   <div id="modal" class="modal hidden" role="dialog" aria-modal="true">

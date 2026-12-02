@@ -100,7 +100,13 @@ label { display: grid; gap: 5px; font-size: 12px; font-weight: 600; color: var(-
 .demo-note { margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--warn-soft); color: var(--warn); font-size: 13px; }
 .error { margin: 0; color: var(--bad); font-weight: 600; }
 .partners { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-top: 6px; }
-.partners img { height: 26px; object-fit: contain; opacity: .85; }
+.partners { border-top: 1px solid var(--line); padding-top: 14px; }
+.partners-title { width: 100%; text-align: center; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.partners img, .footer img { height: 28px; max-width: 130px; object-fit: contain; background: #fff; border-radius: 6px; padding: 3px 6px; }
+.footer { max-width: 1320px; margin: 10px auto 24px; padding: 14px 20px; display: flex; gap: 14px; align-items: center; justify-content: center; flex-wrap: wrap;
+  border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+.logo { width: 44px; height: 40px; }
+.logo-lg { width: 72px; height: 64px; }
 
 /* ---------- En-tête et onglets ---------- */
 .topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 12px;

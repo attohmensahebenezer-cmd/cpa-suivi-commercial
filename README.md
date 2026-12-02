@@ -55,8 +55,8 @@ git push -u origin main
 ```
 
 ## Logos
-- Logo CPA : `assets/logo-cpa.svg` (ou `.png`, en adaptant `index.html`). Sans fichier, un logo « CPA » provisoire s'affiche.
-- Logos partenaires : `assets/partenaires/` (affichés sur l'écran de connexion).
+- Logo CPA : `assets/logo-cpa.png` (fond transparent).
+- Logos partenaires : `assets/partenaires/` (SOLIDWORKS, Dassault Systèmes, ABBK PhysicsWorks), affichés sur l'écran de connexion et en pied de page. Pour en ajouter un, déposez le fichier et ajoutez une balise `<img>` dans `index.html` (deux endroits).
 
 ## Tester sur le PC (mode démo)
 Si `js/config.js` est vide, la plateforme fonctionne en **mode démo** : n'importe quel e-mail/code,

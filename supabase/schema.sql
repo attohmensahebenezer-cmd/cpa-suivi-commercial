@@ -173,6 +173,12 @@ drop policy if exists "produits gestion" on public.produits;
 create policy "produits gestion" on public.produits for all to authenticated
   using (public.is_admin()) with check (public.is_admin());
 
+-- Accès par l'API : réservé aux personnes connectées, puis filtré par les règles ci-dessus
+grant usage on schema public to anon, authenticated;
+revoke all on public.profiles, public.prospects, public.interactions, public.bons_commande, public.produits from anon;
+grant select, insert, update, delete on public.profiles, public.prospects, public.interactions,
+  public.bons_commande, public.produits to authenticated;
+
 -- Temps réel : les écrans se mettent à jour dès qu'un collègue modifie une fiche
 do $$
 declare t text;

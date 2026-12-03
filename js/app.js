@@ -90,6 +90,7 @@ async function start() {
   if (data.MODE_DEMO) $("#demo-banner").classList.remove("hidden");
   data.onAuthChange((ev) => { if (ev === "SIGNED_OUT") location.reload(); });
   S.user = await data.currentUser();
+  $("#loading").classList.add("hidden");
   S.user ? enterApp() : showLogin();
 }
 

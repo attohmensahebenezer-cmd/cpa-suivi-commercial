@@ -1,5 +1,5 @@
 // CPA – Plateforme de suivi commercial : interface
-import * as data from "./data.js?v=4";
+import * as data from "./data.js?v=5";
 
 // ---------------------------------------------------------------- Référentiels
 const ETAPES = [
@@ -110,6 +110,20 @@ $("#login-form").addEventListener("submit", async (e) => {
     err.textContent = ex.message;
     err.classList.remove("hidden");
   }
+});
+
+$("#toggle-pwd").addEventListener("click", () => {
+  const input = $("#login-password");
+  const show = input.type === "password";
+  input.type = show ? "text" : "password";
+  const b = $("#toggle-pwd");
+  const label = show ? "Masquer le code" : "Afficher le code";
+  b.setAttribute("aria-pressed", String(show));
+  b.setAttribute("aria-label", label);
+  b.title = label;
+  b.querySelector(".eye-open").classList.toggle("hidden", show);
+  b.querySelector(".eye-closed").classList.toggle("hidden", !show);
+  input.focus();
 });
 
 $("#forgot").addEventListener("click", async () => {

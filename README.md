@@ -1,4 +1,4 @@
-# CPA – Plateforme de suivi commercial
+# Gestion Commerciale CPA-Togo
 
 Plateforme en ligne pour suivre la prospection de CPA (Consultations & Projets d'Afrique) :
 clients potentiels, échanges, étapes, bons de commande, projection du chiffre d'affaires et prix.

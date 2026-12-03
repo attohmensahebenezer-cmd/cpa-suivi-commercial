@@ -1,5 +1,5 @@
 // Couche d'accès aux données : Supabase en production, navigateur en mode démo.
-import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js?v=4";
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js?v=5";
 
 export const MODE_DEMO = !SUPABASE_URL || !SUPABASE_ANON_KEY;
 const TABLES = ["prospects", "interactions", "bons_commande", "produits", "profiles"];

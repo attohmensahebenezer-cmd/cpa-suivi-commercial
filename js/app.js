@@ -1,5 +1,5 @@
 // CPA – Plateforme de suivi commercial : interface
-import * as data from "./data.js";
+import * as data from "./data.js?v=4";
 
 // ---------------------------------------------------------------- Référentiels
 const ETAPES = [
